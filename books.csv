@@ -1,0 +1,57 @@
+Catégorie;Titre;Auteur;Année;Disponible
+
+Roman;Madame Bovary;Gustave Flaubert;1857;yes
+Roman;Germinal;Emile Zola;1885;no
+Roman;Notre-Dame de Paris;Victor Hugo;1831;yes
+Roman;Bel-Ami;Guy de Maupassant;1885;yes
+Roman;La Chartreuse de Parme;Stendhal;1839;no
+Roman;Le Pere Goriot;Balzac;1835;yes
+Roman;L'Education sentimentale;Gustave Flaubert;1869;no
+Roman;La Condition humaine;Andre Malraux;1933;yes
+Roman;La Peste;Albert Camus;1947;no
+Roman;L'Etranger;Albert Camus;1942;yes
+
+Theatre;Andromaque;Racine;1667;yes
+Theatre;Le Cid;Corneille;1636;yes
+Theatre;Le Tartuffe;Moliere;1664;no
+Theatre;Dom Juan;Moliere;1665;yes
+Theatre;Les Fourberies de Scapin;Moliere;1671;yes
+Theatre;Berenice;Racine;1670;no
+Theatre;Britannicus;Racine;1669;yes
+Theatre;Les Justes;Albert Camus;1949;yes
+Theatre;Rhinoceros;Ionesco;1959;no
+Theatre;En attendant Godot;Beckett;1952;yes
+
+Philosophie;Discours de la methode;Descartes;1637;yes
+Philosophie;Ethique;Spinoza;1677;no
+Philosophie;Ainsi parlait Zarathoustra;Nietzsche;1883;yes
+Philosophie;Le Contrat social;Rousseau;1762;yes
+Philosophie;Le Banquet;Platon;380;no
+Philosophie;Metaphysique;Aristote;350;yes
+Philosophie;Essais;Montaigne;1580;yes
+Philosophie;Traite sur la tolerance;Voltaire;1763;no
+Philosophie;Etre et Temps;Heidegger;1927;yes
+Philosophie;Le Capital;Marx;1867;no
+
+Science;Traite d'optique;Newton;1704;yes
+Science;Principe de relativite;Albert Einstein;1905;yes
+Science;Systeme du monde;Laplace;1796;no
+Science;Dialogue sur les deux grands systemes;Galilee;1632;yes
+Science;L'Interpretation des reves;Freud;1899;no
+Science;Introduction a la Psychanalyse;Freud;1916;yes
+Science;Cosmos;Carl Sagan;1980;yes
+Science;Une breve histoire du temps;Stephen Hawking;1988;no
+Science;Sur l'origine des especes;Darwin;1859;no
+Science;Le Gene egoiste;Richard Dawkins;1976;yes
+
+Histoire;La Guerre des Gaules;Jules Cesar;52;yes
+Histoire;L'Histoire;Herodote;440;no
+Histoire;Les Rois maudits;Maurice Druon;1955;yes
+Histoire;Le Siecle de Louis XIV;Voltaire;1751;yes
+Histoire;Histoire de la Revolution francaise;Jules Michelet;1847;no
+Histoire;Sapiens;Yuval Noah Harari;2011;yes
+Histoire;Homo Deus;Yuval Noah Harari;2015;yes
+Histoire;La Chute de l'Empire romain;Gibbon;1776;no
+Histoire;Les Croisades vues par les Arabes;Amin Maalouf;1983;yes
+Histoire;La Premiere Guerre mondiale;Jean-Yves Le Naour;2013;yes
+
